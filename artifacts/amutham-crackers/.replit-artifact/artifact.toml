@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Amutham Crackers Shop"
+version = "1.0.0"
+id = "artifacts/amutham-crackers"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22145
+
+[services.development]
+run = "pnpm --filter @workspace/amutham-crackers run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/amutham-crackers", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/amutham-crackers/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22145"
+BASE_PATH = "/"

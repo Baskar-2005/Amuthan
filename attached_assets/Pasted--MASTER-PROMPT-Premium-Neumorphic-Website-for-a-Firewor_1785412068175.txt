@@ -1,0 +1,448 @@
+# MASTER PROMPT — Premium Neumorphic Website for a Fireworks Store
+
+## Objective
+
+Design and develop an award-worthy, premium, modern, responsive website for **Amutham Crackers Shop**, a fireworks retailer. The website should feel luxurious, festive, interactive, and memorable while maintaining excellent usability and fast performance.
+
+This is **not** a typical e-commerce template. It should look like something that could win design awards, with beautiful animations, smooth interactions, and a polished visual identity.
+
+---
+
+# Design Language
+
+The entire UI should follow a **Modern Neumorphism Design System**.
+
+The design should include:
+
+* Soft raised surfaces
+* Soft inset components
+* Diffused shadows
+* Rounded corners (18–30px)
+* Smooth gradients
+* Elegant spacing
+* Premium typography
+* Layered depth
+* Modern card-based layouts
+
+Avoid hard borders.
+
+Every component should appear naturally elevated from the background.
+
+---
+
+# Visual Style
+
+Create a premium festive atmosphere inspired by:
+
+* Deep charcoal backgrounds
+* Warm orange glow
+* Golden highlights
+* Soft amber lighting
+* Firework spark particles
+* Floating glowing dust
+* Rich gradients
+* Elegant shadows
+
+The website should feel warm, luxurious, and exciting without becoming visually noisy.
+
+---
+
+# Hero Section
+
+Create an unforgettable hero experience.
+
+Include:
+
+* Massive headline
+* Premium typography
+* Floating glowing fireworks
+* Animated spark particles
+* Soft smoke effects
+* Slow-moving background gradients
+* Floating neumorphic cards
+* Glass highlights
+* Premium CTA buttons
+
+Suggested heading:
+
+"Celebrate Every Moment with Premium Fireworks"
+
+Subheading:
+
+"Discover high-quality crackers for Diwali, weddings, birthdays, temple festivals, and every celebration."
+
+Primary CTA
+
+Shop Collection
+
+Secondary CTA
+
+View Festival Offers
+
+---
+
+# Motion Design
+
+The entire website should feel alive.
+
+Use:
+
+* Smooth scrolling
+* Scroll-triggered animations
+* Fade animations
+* Soft scaling
+* Floating effects
+* Hover elevation
+* Glow transitions
+* Ripple interactions
+* Card lifting
+* Magnetic buttons
+* Animated counters
+* Text reveal animations
+
+Avoid excessive animation.
+
+Everything should feel smooth and premium.
+
+---
+
+# Sections
+
+### Hero
+
+Large cinematic introduction
+
+### Featured Collections
+
+Premium neumorphic product cards
+
+Examples:
+
+* Gift Boxes
+* Family Packs
+* Kids Collection
+* Fancy Fireworks
+* Sky Shots
+* Ground Spinners
+* Sparklers
+* Rockets
+* Flower Pots
+* Atom Bombs
+
+---
+
+### Festival Offers
+
+Large promotional banners
+
+Countdown timer
+
+Animated offer badges
+
+---
+
+### Why Choose Us
+
+Display features inside floating neumorphic cards.
+
+Examples:
+
+* Premium Quality
+* Best Prices
+* Genuine Products
+* Safe Packaging
+* Bulk Orders
+* Fast Delivery
+* Trusted Since Years
+
+---
+
+### Product Showcase
+
+Beautiful product cards featuring:
+
+* Product image
+* Name
+* Category
+* Price
+* Discount
+* Stock badge
+* Quick View
+* Add to Cart
+* Wishlist
+
+Hover effects:
+
+* Card lifts
+* Soft glow
+* Image zoom
+* Floating shadows
+
+---
+
+### Safety First
+
+Illustrated safety instructions with premium icons and soft neumorphic information cards.
+
+---
+
+### Customer Reviews
+
+Large floating testimonial cards
+
+Smooth carousel
+
+Star ratings
+
+Customer photos
+
+---
+
+### Gallery
+
+Responsive masonry gallery
+
+Hover animations
+
+Lightbox preview
+
+---
+
+### FAQ
+
+Elegant accordion
+
+Soft inset panels
+
+Animated open/close
+
+---
+
+### Contact
+
+Interactive contact form
+
+Embedded Google Map
+
+WhatsApp button
+
+Call button
+
+Store timing
+
+Address
+
+---
+
+# Components
+
+Every UI component must follow neumorphism.
+
+Including:
+
+* Buttons
+* Inputs
+* Cards
+* Search
+* Filters
+* Navigation
+* Footer
+* FAQ
+* Product cards
+* Icons
+* Counters
+* Tabs
+
+Buttons should have:
+
+Raised state
+
+Hover lift
+
+Pressed inset effect
+
+Soft shadows
+
+Glow animation
+
+---
+
+# Navigation
+
+Sticky floating navigation bar.
+
+Include:
+
+Logo
+
+Home
+
+Products
+
+Festival Offers
+
+Safety Tips
+
+Gallery
+
+About
+
+Contact
+
+Dark/Light toggle
+
+Search
+
+Wishlist
+
+Cart
+
+---
+
+# Typography
+
+Modern premium typography.
+
+Large headlines
+
+Comfortable spacing
+
+High readability
+
+Bold display fonts for headings
+
+Clean sans-serif for body text
+
+Perfect hierarchy
+
+---
+
+# Color Palette
+
+Primary
+
+Deep Charcoal
+
+Secondary
+
+Warm Orange
+
+Accent
+
+Golden Yellow
+
+Highlight
+
+Soft Amber Glow
+
+Background
+
+Soft Off-White (Light Mode)
+
+Rich Dark Graphite (Dark Mode)
+
+Success
+
+Emerald Green
+
+Danger
+
+Festival Red
+
+---
+
+# Micro Interactions
+
+Every interaction should feel satisfying.
+
+Include:
+
+Hover lift
+
+Glow
+
+Soft press animation
+
+Ripple
+
+Elastic transitions
+
+Animated icons
+
+Button bounce
+
+Smooth loading states
+
+Skeleton loaders
+
+Animated success states
+
+---
+
+# Mobile Experience
+
+The mobile version should not be a scaled-down desktop site.
+
+Create a mobile-first premium experience.
+
+Include:
+
+Bottom navigation
+
+Sticky action buttons
+
+Smooth gestures
+
+Floating cart
+
+Fast product browsing
+
+Large touch targets
+
+Optimized spacing
+
+---
+
+# Performance
+
+Maintain premium visuals while keeping performance excellent.
+
+Use:
+
+Lazy loading
+
+Image optimization
+
+Modern formats
+
+Code splitting
+
+Responsive images
+
+GPU-accelerated animations
+
+Minimal layout shifts
+
+---
+
+# Accessibility
+
+High contrast
+
+Keyboard navigation
+
+Proper focus states
+
+Semantic HTML
+
+ARIA labels
+
+Reduced motion support
+
+Readable typography
+
+---
+
+# Final Goal
+
+The finished website should immediately communicate trust, celebration, quality, and premium craftsmanship. Visitors should feel the excitement of festival shopping through elegant neumorphic surfaces, subtle lighting, smooth motion, and refined interactions, resulting in an experience that is memorable, modern, and worthy of a top-tier design showcase.
